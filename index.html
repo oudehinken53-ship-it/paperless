@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>n8n Google Drive PDF-Import</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="container">
+    <h1>n8n Google Drive PDF-Import</h1>
+    <p>Private Automatisierung für das Dokumentenarchiv des Betreibers.</p>
+    <nav aria-label="Hauptnavigation">
+      <a href="index.html" aria-current="page">Startseite</a>
+      <a href="privacy.html">Datenschutzhinweise</a>
+    </nav>
+  </header>
+  <main id="main" class="container">
+    <section aria-labelledby="import">
+      <h2 id="import">Was die Anwendung macht</h2>
+      <p>Der Betreiber verbindet sein Google-Konto über OAuth mit seiner selbst
+        gehosteten n8n-Instanz. Die Automatisierung prüft einen festgelegten
+        Google-Drive-Ordner regelmäßig auf neue PDF-Dateien und importiert diese
+        in die eigene Paperless-ngx-Instanz. Bereits beim Einrichten vorhandene
+        Dateien werden nicht automatisch nachträglich importiert.</p>
+      <p>Die Quelldateien bleiben in Google Drive erhalten. Der Importlauf
+        löscht keine Drive-Dateien. Dokumente und zugehörige Metadaten werden
+        im privaten Archiv gespeichert; Importzustände helfen, Wiederholungen
+        zu erkennen.</p>
+    </section>
+    <section aria-labelledby="access">
+      <h2 id="access">Zugang und Berechtigungen</h2>
+      <p>Die Anwendung dient dem privaten Gebrauch und bietet keine öffentliche
+        Registrierung an. Diese Website ist nur eine Infoseite und kein Zugang
+        zum Dokumentenarchiv.</p>
+      <p>Die Verarbeitung ist im Importprogramm auf den festgelegten Ordner
+        begrenzt. Das ist keine Zusicherung, dass die von Google erteilten
+        OAuth-Berechtigungen technisch nur diesen Ordner umfassen. Maßgeblich
+        sind die bei Google tatsächlich genehmigten Berechtigungen.</p>
+    </section>
+    <section aria-labelledby="processing">
+      <h2 id="processing">Speicherung und weitere Verarbeitung</h2>
+      <p>Paperless speichert die importierten Dokumente und verarbeitet sie in
+        der Infrastruktur des Betreibers. Eine getrennte KI-Unterstützung kann
+        ausgelesene Dokumenttexte und zur Aufgabe erforderliche Angaben an die
+        Google Gemini API senden, um Metadaten vorzuschlagen oder zu ergänzen.
+        Diese KI-Verarbeitung ist nicht der Drive-Import selbst.</p>
+      <p>Private Dokumente, OAuth-Tokens und API-Schlüssel werden nicht auf dieser
+        öffentlichen Website bereitgestellt. Weitere Angaben zu Hosting,
+        Datenverarbeitung und Widerruf stehen in den
+        <a href="privacy.html">Datenschutzhinweisen</a>.</p>
+    </section>
+    <section aria-labelledby="contact">
+      <h2 id="contact">Kontakt</h2>
+      <p>Albert Oudehinken · <a href="mailto:oudehinken53@gmail.com">oudehinken53@gmail.com</a></p>
+    </section>
+  </main>
+  <footer class="container">
+    <p>Stand: 21. Oktober 2026 · <a href="privacy.html">Datenschutzhinweise</a></p>
+  </footer>
+</body>
+</html>
